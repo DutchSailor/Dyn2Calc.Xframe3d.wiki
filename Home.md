@@ -4,3 +4,5 @@ Nodes:
 * Dyn2Calc.Xframe3DExportXML
 * Dyn2Calc.Xframe3DImportXML
 * Dyn2Calc.Xframe3DProfiles
+* Dyn2Calc.Xframe3DSteelconnections
+* Dyn2Calc.Xframe3DRebar
