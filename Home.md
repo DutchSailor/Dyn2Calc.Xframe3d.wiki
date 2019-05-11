@@ -8,3 +8,4 @@ Nodes:
 * Dyn2Calc.Xframe3DMaterials
 * Dyn2Calc.Xframe3DSteelconnections
 * Dyn2Calc.Xframe3DRebar
+* Dyn2Calc.Xframe3DSettingsNode
