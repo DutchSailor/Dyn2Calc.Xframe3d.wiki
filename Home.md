@@ -11,3 +11,16 @@ Nodes:
 * Dyn2Calc.Xframe3DRebar
 * Dyn2Calc.Xframe3DSettings
 
+
+Functionality:
+* Revit to Xframe3d
+**Mapping Steelsections
+**Mapping Concrete section
+**Structural Columns
+**Null Handling
+
+* Xframe3d to Revit
+**Mapping Steelsections
+**Mapping Concrete section
+**Structural Columns
+**Null Handling
