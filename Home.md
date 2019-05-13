@@ -14,21 +14,13 @@ Nodes:
 
 Functionality:
 * Revit to Xframe3d
+*Mapping Steelsections
+*Mapping Concrete section
+*Structural Columns
+*Null Handling
 
-**Mapping Steelsections
-
-**Mapping Concrete section
-
-**Structural Columns
-
-**Null Handling
-
-* Xframe3d to Revit
-
-**Mapping Steelsections
-
-**Mapping Concrete section
-
-**Structural Columns
-
-**Null Handling
+*Xframe3d to Revit
+*Mapping Steelsections
+*Mapping Concrete section
+*Structural Columns
+*Null Handling
