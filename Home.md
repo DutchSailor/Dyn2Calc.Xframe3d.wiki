@@ -18,6 +18,8 @@ Functionality:
 *Mapping Concrete section
 *Structural Columns
 *Null Handling
+*Center Handling
+
 
 *Xframe3d to Revit
 *Mapping Steelsections
