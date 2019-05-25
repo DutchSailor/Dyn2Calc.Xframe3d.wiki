@@ -36,3 +36,34 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 ** Mapping Concrete section
 ** Structural Columns
 ** Null Handling
+
+Not supported yet:
+* Materials
+* Concrete section 
+Only concrete sections are supported with a width between 100 and 600 and a height of 100 to 800 with an interval of 50 mm.
+
+* Wood section
+* Built-up section
+* 
+# Instructions
+
+## Revit to Xframe3d
+### Sectionmapping
+In the node 'Xframe3DSectionmappingRevitToXframe' is a list included with all the sections in Revit and X-frame.
+
+## Xframe3d to Revit
+
+
+
+## XML Structure
+* Nodes
+* Supports
+* Grids 
+* Profiles
+
+Material Type
+0: Steel
+1: Concrete
+
+* Beams
+
