@@ -4,8 +4,6 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 ## **Current Nodes**
 * Dyn2Calc.Xframe3DExportXML
 * Dyn2Calc.Xframe3DImportXML
-* Dyn2Calc.Xframe3DSectionmappingRevitToXframe3D
-* Dyn2Calc.Xframe3DSectionmappingXframe3DToRevit
 
 ## **Future Nodes**
 * Dyn2Calc.Xframe3DMaterialsmapping
@@ -23,13 +21,3 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 
 ### 0.0.1 
 * Alpha Release
-
-## Workflows
-
-### Revit to X-frame3D
-
-![](RevittoX-frame3D.gif)
-
-### X-fram3D to Revit Place piles based on supports
-
-![](X-frame3DtoRevit.gif)
