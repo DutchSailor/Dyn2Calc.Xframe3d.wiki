@@ -15,8 +15,21 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 
 ## Changelog
 
-### 0.0.2
+### 0.1.0
 * Concrete and wood section recognition added
+* Export and import node added.
+* Example workspaces added.
+* Importnode expanded.
 
 ### 0.0.1 
 * Alpha Release
+
+## Workflows
+
+### Revit to X-frame3D
+
+![](RevittoX-frame3D.gif)
+
+### X-fram3D to Revit Place piles based on supports
+
+![](X-frame3DtoRevit.gif)
