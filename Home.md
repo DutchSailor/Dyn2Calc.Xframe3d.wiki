@@ -2,14 +2,15 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 
 
 ## **Current Nodes**
-* Dyn2Calc.Xframe3DExportXML
-* Dyn2Calc.Xframe3DImportXML
+* Xframe3DExportXML
+* Xframe3DImportXML
 
 ## **Future Nodes**
-* Dyn2Calc.Xframe3DMaterialsmapping
-* Dyn2Calc.Xframe3DSteelconnections
-* Dyn2Calc.Xframe3DRebar
-* Dyn2Calc.Xframe3DSettings
+* Dyn2CalcXframe3DGrids
+* Dyn2CalcXframe3DMaterialsmapping
+* Dyn2CalcXframe3DSteelconnections
+* Dyn2CalcXframe3DRebar
+* Dyn2CalcXframe3DSettings
 
 ## Changelog
 
