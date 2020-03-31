@@ -14,6 +14,12 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 
 ## Changelog
 
+### 0.1.x
+* Importnode expanded with Rebardata
+* Xframe3DGrids node added
+
+
+
 ### 0.1.0
 * Concrete and wood section recognition added
 * Export and import node added.
