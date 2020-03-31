@@ -16,10 +16,10 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 
 ## Changelog
 
-### 0.1.x
+### 0.2.x(not yet released)
 * Dyn2Calc_Xframe3D_ImportXML: expanded with Rebardata
 * Dyn2Calc_Xframe3D_ImportXML: expanded with ProfileShape Properties
-* Xframe3DGrids node added
+* Dyn2Calc_Xframe3D_Grids node added
 
 
 ### 0.1.0
