@@ -7,7 +7,8 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 
 ## **Future Nodes**
 * Dyn2Calc_Xframe3D_Grids
-* Dyn2Calc_Xframe3D_ProfilesToRevitFamilies
+* Dyn2Calc_Xframe3D_SteelSectionsNames
+* Dyn2Calc_Xframe3D_MapSteelSectionsXframeToRevit
 * Dyn2Calc_Xframe3D_Materialsmapping
 * Dyn2Calc_Xframe3D_Steelconnections
 * Dyn2Calc_Xframe3D_Rebar
@@ -17,6 +18,7 @@ Welcome to the Dyn2Calc.Xframe3d wiki!
 ## Changelog
 
 ### 0.2.x(not yet released)
+* Dyn2Calc_Xframe3D_SteelSectionsNames
 * Dyn2Calc_Xframe3D_ImportXML: expanded with Rebardata
 * Dyn2Calc_Xframe3D_ImportXML: expanded with ProfileShape Properties
 * Dyn2Calc_Xframe3D_Grids node added
